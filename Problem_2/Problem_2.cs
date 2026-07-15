@@ -17,6 +17,7 @@ public class Problem_2
         Console.WriteLine(sum);
     }
 
+    // Calculates the nth Fibonacci number
     private static int FibonacciNumber(int n)
     {
         if (n <= 1)
