@@ -1,4 +1,4 @@
-class ProblemZero:
+class Problem1:
     def main(self):
         sum = 0
         for i in range(1, 1000):
@@ -7,5 +7,5 @@ class ProblemZero:
         return sum
 
 if __name__ == "__main__":
-    ProblemZero = ProblemZero()
-    print(ProblemZero.main())
+    Problem1 = Problem1()
+    print(Problem1.main())

@@ -1,6 +1,6 @@
 using System;
 
-public class Problem_Zero
+public class Problem_0
 {
     public static void Main(string[] args)
     {
