@@ -1,4 +1,4 @@
-class Problem5:
+class Problem_5:
     def main(self):
         smallest_multiple = 1
         for i in range(2, 21):
@@ -16,5 +16,5 @@ class Problem5:
         return a
 
 if __name__ == "__main__":
-    Problem5 = Problem5()
-    print(Problem5.main())
+    Problem_5 = Problem_5()
+    print(Problem_5.main())

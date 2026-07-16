@@ -1,4 +1,4 @@
-class Problem2:
+class Problem_3:
     def main(self):
         number = 600851475143
         largest_prime_factor = self._get_largest_prime_factor(number)
@@ -15,5 +15,5 @@ class Problem2:
         return largest_prime_factor
 
 if __name__ == "__main__":
-    Problem2 = Problem2()
-    print(Problem2.main())
+    Problem_3 = Problem_3()
+    print(Problem_3.main())

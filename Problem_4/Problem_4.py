@@ -1,4 +1,4 @@
-class Problem2:
+class Problem_4:
     def main(self):
         largestPalindrome = 0
         for i in range(100, 1000):
@@ -9,5 +9,5 @@ class Problem2:
         return largestPalindrome
 
 if __name__ == "__main__":
-    Problem2 = Problem2()
-    print(Problem2.main())
+    Problem_4 = Problem_4()
+    print(Problem_4.main())

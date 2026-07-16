@@ -1,4 +1,4 @@
-class Problem2:
+class Problem_2:
     def main(self):
         sum = 0
         n = 0
@@ -17,5 +17,5 @@ class Problem2:
             return self._FibonacciNumber(n-1) + self._FibonacciNumber(n-2)
 
 if __name__ == "__main__":
-    Problem2 = Problem2()
-    print(Problem2.main())
+    Problem_2 = Problem_2()
+    print(Problem_2.main())
